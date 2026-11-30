@@ -36,6 +36,8 @@ setup(
     ],
     install_requires=[
         'XBlock',
+        'xblock-utils',
+        'pytz',
     ],
     entry_points={
         'xblock.v1': [
